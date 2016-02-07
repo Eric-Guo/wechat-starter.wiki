@@ -1,6 +1,6 @@
 ## Start puma via command line
 
-`puma -C config/puma.rb`
+`RAILS_ENV=production puma -C config/puma.rb`
 
 ## Nginx configuration example
 
