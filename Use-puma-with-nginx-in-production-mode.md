@@ -5,6 +5,8 @@
 ## Nginx configuration example
 
 ```
+# Here assume your app is /apps/wechat-starter
+
 upstream puma {
   server unix:/apps/wechat-starter/shared/sockets/puma.sock;
 }
